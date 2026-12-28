@@ -1,0 +1,2 @@
+# Optional BLE input; kept compatible with Python 3.10 and Windows 10.
+bleak==0.22.3

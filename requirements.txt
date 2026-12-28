@@ -1,0 +1,3 @@
+# Optional: only physical USB serial sensors require this dependency.
+# Offline wheel is included in vendor/wheels.
+pyserial==3.5

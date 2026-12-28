@@ -1,0 +1,21 @@
+# Local experiment records and exports
+data/
+qa_visual/
+*.zip
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Development tools and local secrets
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

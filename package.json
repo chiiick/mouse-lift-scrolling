@@ -1,0 +1,13 @@
+{
+  "name": "mouselift-lab-local",
+  "version": "2.0.0-beta.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:logic": "node --test tests/logic.test.mjs tests/pdf_compat.test.mjs",
+    "test:e2e": "node tests/browser.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0-beta.1",
+  "schema_version": 2,
+  "max_gain": 4,
+  "button_input": "right_mouse_hold",
+  "scrollbar_wheel_allowed": true,
+  "scrollbar_type": "custom_page_track",
+  "line_px": 22,
+  "timeout_seconds": 90,
+  "controlled_distances_h": [2,12],
+  "target_sizes_px": [40,120],
+  "lift_on_mm": 6,
+  "lift_off_mm": 3,
+  "full_gain_mm": 20,
+  "median_window": 3,
+  "confirm_samples": 2,
+  "stale_ms": 300,
+  "note": "Reference profile. The authoritative per-session settings and generated tasks are saved in session.json."
+}
