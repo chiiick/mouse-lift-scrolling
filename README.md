@@ -7,9 +7,10 @@ button-boosted scrolling, scrollbar use, and two mouse-lift controls.
 
 ## Contributions
 
-This was a four-person HCI project. The team built the study app,
-task presentation, input logging, and USB serial and BLE sensor
-integration. Individual responsibilities require confirmation.
+In this four-person HCI project, I analyzed completion times and wheel
+events across the five techniques. I averaged valid trials within
+sessions and ran repeated-measures ANOVAs for short and long distances.
+The team's app presents tasks, logs input, and connects to lift sensors.
 
 ## Results
 
@@ -17,6 +18,10 @@ The software checks passed with 19 Python tests, 15 Node.js tests, and
 16 Chromium end-to-end checks. They cover the local service, mocked BLE,
 scrolling logic, protocol balancing, and the browser trial and export flows. The app records completion time,
 wheel input, and movement for each trial.
+
+![Full-screen Mouse Lift scrolling task in a browser test](assets/scrolling-trial.png)
+
+Full-screen trial captured during automated testing with demo content.
 
 ## Getting Started
 
